@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroShield AI | Security Command Center</title>
+    <style>
+        :root { --bg: #0b0e14; --card: #1c2128; --accent: #00f2ff; --text: #ffffff; }
+        body { background-color: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+        .dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: var(--card); padding: 20px; border-radius: 12px; border: 1px solid #333; }
+        .stat-value { font-size: 2em; color: var(--accent); font-weight: bold; }
+        h2 { border-bottom: 1px solid #333; padding-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>NeuroShield AI Command Center</h1>
+    <div class="dashboard">
+        <div class="card">
+            <h2>Cognitive Stability Index</h2>
+            <div class="stat-value">94%</div>
+            <p>Security Status: Excellent</p>
+        </div>
+        <div class="card">
+            <h2>Total Threats Blocked</h2>
+            <div class="stat-value">23,847</div>
+            <p>Detected via Intent Drift Engine</p>
+        </div>
+    </div>
+</body>
+</html>
